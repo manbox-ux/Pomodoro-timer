@@ -5,7 +5,7 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
-    base: '/Pomodoro-timer/'
+    base: '/Pomodoro-timer/',
     plugins: [react(), tailwindcss()],
     resolve: {
       alias: {
