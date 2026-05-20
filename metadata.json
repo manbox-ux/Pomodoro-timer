@@ -1,0 +1,6 @@
+{
+  "name": "Pomodoro Focus Timer",
+  "description": "An advanced Pomodoro clock application featuring task management, custom timer settings, and local statistics tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
